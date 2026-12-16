@@ -52,7 +52,7 @@ Each render costs **200 credits**. What you get back is a clean MP4.
 
 1. **Upload** — drop in up to 5 images. One is enough for a basic shot; 3–5 gives the model more angles to keep the face and outfits consistent.
 2. **Describe** — write the scene, or start from a template and edit it. Pick a style, resolution, duration and aspect ratio.
-3. **Generate** — hit the button and wait for the render. Download the result; there is no watermark to strip.
+3. **Generate** — hit the button and wait for the render. Download the MP4, ready to use.
 
 No timeline, no keyframes, no GPU. The whole job is prompt + references.
 
