@@ -2,7 +2,7 @@
 
 # Uncensored AI Video Generator
 
-**Turn a photo or a written scene into a cinematic clip — no prompt filters, no watermark, no install.**
+**Turn a photo or a written scene into a cinematic clip — no prompt filters, no install.**
 
 [![▶ Generate your first NSFW AI Video](https://img.shields.io/badge/%E2%96%B6%20Generate%20your%20first%20NSFW%20AI%20Video-338FFF?style=for-the-badge)](https://deepswapface.ai/uncensored-ai-video-generator/)
 [![Adults only](https://img.shields.io/badge/Adults%20only-18%2B-111111?style=for-the-badge)](#responsible-use)
@@ -22,7 +22,7 @@ Most AI video tools filter the prompt before anything renders: you describe a sc
 - **Text to video:** describe the shot and the model builds the scene — subject, action, camera move, light and style.
 - **Style presets:** cinematic, anime, realistic or sexy, with your own wording whenever the presets are not enough.
 - **Duration, resolution and aspect ratio:** render 16:9, 9:16 or 1:1 for wherever the clip is going.
-- **No watermark, no install:** it runs in the browser on a laptop or a phone.
+- **No install:** it runs in the browser on a laptop or a phone.
 - **200 credits per render**, clean MP4 back.
 
 ---
@@ -44,7 +44,7 @@ It does **not** mean anything goes. The tool is 18+, and the rules below still a
 - **Motion physics** — hair, fabric and environmental interaction are simulated instead of frozen, which is the difference between "slideshow" and "video".
 - **Resolution, duration and aspect ratio** — render 16:9, 9:16 or 1:1 to match where the clip is going, from a vertical short to a widescreen shot.
 
-Each render costs **200 credits**. What you get back is a clean MP4 with no watermark.
+Each render costs **200 credits**. What you get back is a clean MP4.
 
 ---
 
@@ -132,10 +132,6 @@ No — one works. More references help when you need the same character to stay 
 ### Will my uploads be trained on?
 
 The site states content is not used for training and is deleted after processing.
-
-### Is there a watermark?
-
-No. The output MP4 is clean.
 
 ### Can I use clips commercially?
 
