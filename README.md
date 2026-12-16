@@ -2,8 +2,6 @@
 
 [Uncensored AI Video Generator](https://deepswapface.ai/uncensored-ai-video-generator/) turns a photo or a written idea into a short cinematic clip — no prompt filters, no watermark, nothing to install. Upload up to 5 images, describe the scene, pick a style, and let the model handle motion, lighting and character consistency across frames.
 
-![Uncensored AI Video Generator](assets/hero.png)
-
 Most "unfiltered" generators are one of two things: a self-hosted ComfyUI stack that needs a 24 GB GPU and a weekend of setup, or a web tool that quietly blocks half the prompts you type. This one sits in the middle — hosted, browser-only, and it lets the prompt through.
 
 👉 **Try it here:** <https://deepswapface.ai/uncensored-ai-video-generator/>
@@ -19,8 +17,6 @@ It does **not** mean anything goes. The tool is 18+, and the rules below still a
 ---
 
 ## What it does
-
-![Image to video](assets/img2video.jpg)
 
 - **Image to video** — feed it 1–5 reference photos and it keeps the character recognizable from the first frame to the last. Good for turning a portrait or product shot into a moving clip.
 - **Text to video** — describe the shot and let it build the scene. Subject, action, camera move, lighting and style all come from the prompt.
@@ -75,12 +71,6 @@ Three things that improve output more than any other tweak:
 | **Anime** | Character art, music videos, stylized shorts | Keeps linework clean; works better with 2D reference images |
 | **Realistic** | Portraits, product shots, lifestyle clips | Closest to photo input; sharpest when the reference is a clear face shot |
 | **Sexy** | 18+ suggestive content | Legal adult content only — the same consent rules apply |
-
-![Cinematic style](assets/style_cinematic.jpg)
-
-![Anime style](assets/style_anime.jpg)
-
-![Realistic style](assets/style_realistic.jpg)
 
 ---
 
