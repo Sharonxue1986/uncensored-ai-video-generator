@@ -1,10 +1,29 @@
+<div align="center">
+
 # Uncensored AI Video Generator
 
-[Uncensored AI Video Generator](https://deepswapface.ai/uncensored-ai-video-generator/) turns a photo or a written idea into a short cinematic clip — no prompt filters, no watermark, nothing to install. Upload up to 5 images, describe the scene, pick a style, and let the model handle motion, lighting and character consistency across frames.
+**Turn a photo or a written scene into a cinematic clip — no prompt filters, no watermark, no install.**
 
-Most "unfiltered" generators are one of two things: a self-hosted ComfyUI stack that needs a 24 GB GPU and a weekend of setup, or a web tool that quietly blocks half the prompts you type. This one sits in the middle — hosted, browser-only, and it lets the prompt through.
+[![▶ Generate your first NSFW AI Video](https://img.shields.io/badge/%E2%96%B6%20Generate%20your%20first%20NSFW%20AI%20Video-338FFF?style=for-the-badge)](https://deepswapface.ai/uncensored-ai-video-generator/)
+[![Adults only](https://img.shields.io/badge/Adults%20only-18%2B-111111?style=for-the-badge)](#responsible-use)
+[![Prompt cookbook](https://img.shields.io/badge/Prompt-cookbook-f9a825?style=for-the-badge)](PROMPTS.md)
 
-👉 **Try it here:** <https://deepswapface.ai/uncensored-ai-video-generator/>
+[![Uncensored AI Video Generator](assets/site.png)](https://deepswapface.ai/uncensored-ai-video-generator/)
+
+</div>
+
+> **Adults only (18+).** Browser-based tool — nothing to install. Last checked: December 2026.
+
+## Why an uncensored video generator
+
+Most AI video tools filter the prompt before anything renders: you describe a scene, the model quietly removes the parts it does not like, and the clip comes back looking nothing like what you asked for. [Uncensored AI Video Generator](https://deepswapface.ai/uncensored-ai-video-generator/) removes that filter. The prompt goes in as written, and the model spends its effort on the picture instead of second-guessing you.
+
+- **Image to video:** upload up to 5 reference photos and the character stays recognisable from the first frame to the last.
+- **Text to video:** describe the shot and the model builds the scene — subject, action, camera move, light and style.
+- **Style presets:** cinematic, anime, realistic or sexy, with your own wording whenever the presets are not enough.
+- **Duration, resolution and aspect ratio:** render 16:9, 9:16 or 1:1 for wherever the clip is going.
+- **No watermark, no install:** it runs in the browser on a laptop or a phone.
+- **200 credits per render**, clean MP4 back.
 
 ---
 
@@ -67,7 +86,7 @@ Three things that improve output more than any other tweak:
 
 | Style | Best for | Rendering notes |
 |---|---|---|
-| **Cinematic** | Short films, moody edits, trailer-style clips | Deep shadows, lens flare, slow camera moves — see the image below |
+| **Cinematic** | Short films, moody edits, trailer-style clips | Deep shadows, lens flare, slow camera moves |
 | **Anime** | Character art, music videos, stylized shorts | Keeps linework clean; works better with 2D reference images |
 | **Realistic** | Portraits, product shots, lifestyle clips | Closest to photo input; sharpest when the reference is a clear face shot |
 | **Sexy** | 18+ suggestive content | Legal adult content only — the same consent rules apply |
